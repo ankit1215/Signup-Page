@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Create your account with a simple, accessible signup form. Enter your name, email, password, date of birth, and role to get started." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Signup Form | Create Your Account</title>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Acme</span>
+      </a>
+      <p class="tagline">One account. Everything you need to get started.</p>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="card" role="region" aria-labelledby="signup-heading">
+      <h1 id="signup-heading">Signup</h1>
+
+      <form id="signup-form" novalidate>
+
+        <div class="field">
+          <label for="fullName">Full Name</label>
+          <input
+            type="text"
+            id="fullName"
+            name="fullName"
+            autocomplete="name"
+            required
+            aria-describedby="fullName-error"
+          />
+          <p class="error" id="fullName-error" role="alert" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            required
+            aria-describedby="email-error"
+          />
+          <p class="error" id="email-error" role="alert" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            autocomplete="new-password"
+            required
+            minlength="8"
+            aria-describedby="password-error password-hint"
+          />
+          <p class="hint" id="password-hint">At least 8 characters, with an uppercase letter, a lowercase letter, and a number.</p>
+          <p class="error" id="password-error" role="alert" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="confirmPassword">Confirm Password</label>
+          <input
+            type="password"
+            id="confirmPassword"
+            name="confirmPassword"
+            autocomplete="new-password"
+            required
+            aria-describedby="confirmPassword-error"
+          />
+          <p class="error" id="confirmPassword-error" role="alert" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="dob">Date of Birth</label>
+          <input
+            type="text"
+            id="dob"
+            name="dob"
+            placeholder="MM/DD/YYYY"
+            autocomplete="bday"
+            required
+            aria-describedby="dob-error"
+          />
+          <p class="error" id="dob-error" role="alert" aria-live="polite"></p>
+        </div>
+
+        <fieldset class="field role-field">
+          <legend>I am a</legend>
+          <div class="radio-group">
+            <label class="radio-option">
+              <input type="radio" name="role" value="student" required />
+              <span>Student</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="role" value="employee" required />
+              <span>Employee</span>
+            </label>
+          </div>
+          <p class="error" id="role-error" role="alert" aria-live="polite"></p>
+        </fieldset>
+
+        <div class="field checkbox-field">
+          <label class="checkbox-option">
+            <input type="checkbox" id="terms" name="terms" required />
+            <span>I agree to all the Terms and conditions</span>
+          </label>
+          <p class="error" id="terms-error" role="alert" aria-live="polite"></p>
+        </div>
+
+        <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+
+        <button type="submit" class="submit-btn">Signup</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Acme, Inc. All rights reserved.</p>
+      <nav aria-label="Footer">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
